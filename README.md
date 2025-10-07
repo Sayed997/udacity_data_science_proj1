@@ -41,4 +41,4 @@ Paying above market rates strains budgets, while paying below risks losing top t
 **Limitations:** Self‑reported data may include biases such as over/under‑reporting of salary, uneven geographic representation, and subjective interpretation of questions.
 
 ## File Descriptions
-There is 1 notebook available here to showcase work related to the above questions. Markdown cells were used to assist in walking through the thought process for individual steps. There is 1 csv file containing the feature schema that can be uses as a data dictionary. 1 PDF file containing the actual survey is pdf format
+There is 1 notebook available here to showcase work related to the above questions. Markdown cells were used to assist in walking through the thought process for individual steps. There is 2 csv files, the dataset and 1 containing the feature schema that can be uses as a data dictionary. 1 PDF file containing the actual survey is pdf format
